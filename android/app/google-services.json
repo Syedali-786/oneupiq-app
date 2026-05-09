@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "830825214482",
+    "project_id": "myoneupiq",
+    "storage_bucket": "myoneupiq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830825214482:android:1d7d785437772b8565decb",
+        "android_client_info": {
+          "package_name": "com.example.oneupiq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "830825214482-rjreq4548baagoatru6hhep92mpblsja.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.oneupiq",
+            "certificate_hash": "55b04039399dbca7438512e4dca1b52f195b34eb"
+          }
+        },
+        {
+          "client_id": "830825214482-peije8fpc4cvtje89ldghnvcfla16eol.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8flzceUiCngF-ov9mzRlfX-kcZfoBWls"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "830825214482-peije8fpc4cvtje89ldghnvcfla16eol.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "830825214482-hh7etrh0ioj6g5q0e03hvu31g48jf0qg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.oneupiq"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
